@@ -51,7 +51,7 @@ export default async function RootLayout({
           }}
         />
       </head>
-      <body>
+      <body suppressHydrationWarning>
         <Providers>
           <ConnectionBanner />
           {children}
